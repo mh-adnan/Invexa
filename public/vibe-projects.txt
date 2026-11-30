@@ -1,0 +1,223 @@
+﻿Inventory Tracking & Management
+
+🧱 1. Product & Master Data (Core)
+Foundational setup for all inventory logic.
+    • Product creation & management
+
+    • SKU / Barcode (auto & manual)
+
+    • Product categories & sub-categories
+
+    • Units of measurement
+
+    • Product images
+
+    • Cost price & selling price
+
+    • Tax configuration (per product)
+
+    • Product status (active / inactive)
+
+    • Minimum stock / reorder level
+
+    • Product notes / description
+
+
+🏬 2. Warehouse & Location Management (MVP+)
+Now multi-warehouse enabled.
+    • Create & manage multiple warehouses
+
+    • Warehouse address & contact info
+
+    • Default warehouse selection
+
+    • Stock tracking per warehouse
+
+    • Optional bin / rack / zone field
+
+    • Warehouse status (active / inactive)
+
+
+🔄 3. Multi-Warehouse Transfers (Required)
+Clean but powerful transfer flow.
+    • Create stock transfer request
+
+    • Select source & destination warehouse
+
+    • Transfer draft → pending → completed
+
+    • Partial transfers
+
+    • Auto stock deduction from source
+
+    • Auto stock addition to destination
+
+    • Transfer history & logs
+
+    • Transfer cancel / rollback (before completion)
+
+
+📦 4. Stock Management & Adjustments (Core)
+Real-time and auditable.
+    • Opening stock per warehouse
+
+    • Stock in / stock out
+
+    • Manual stock adjustment
+
+    • Adjustment reasons (damage, loss, correction)
+
+    • Stock movement ledger (audit trail)
+
+    • Real-time stock balance
+
+    • Negative stock protection (optional)
+
+
+🧬 5. Serial, Batch & Expiry Tracking (MVP+)
+Critical for pharma, food, electronics.
+Batch Tracking
+    • Batch/lot number
+
+    • Batch quantity
+
+    • Manufacturing & expiry date
+
+    • Batch-wise stock tracking
+
+    • Batch selection during sales/transfer
+
+Serial Number Tracking
+    • Unique serial number per item
+
+    • Serial status (in stock, sold, returned)
+
+    • Serial movement history
+
+    • Serial validation on sale
+
+Expiry Management
+    • Expiry date per batch
+
+    • Expired stock auto-flag
+
+    • Block selling expired items
+
+    • Near-expiry alerts
+
+
+🧾 6. Purchase Management (Essential)
+Inventory source of truth.
+    • Supplier management
+
+    • Purchase order creation
+
+    • Partial & full purchase receiving
+
+    • Batch/serial input during receiving
+
+    • Auto stock update by warehouse
+
+    • Purchase cost tracking
+
+    • Purchase history & documents
+
+
+💰 7. Sales & Stock Deduction (Essential)
+Inventory output logic.
+    • Sales order / invoice
+
+    • Warehouse selection for sale
+
+    • Auto stock deduction
+
+    • Batch / serial selection
+
+    • Sales returns (restock logic)
+
+    • Customer management (basic)
+
+    • Sales history
+
+
+🔔 8. Alerts & Notifications (Critical)
+Often skipped—but must-have.
+    • Low stock alerts (per warehouse)
+
+    • Out-of-stock alerts
+
+    • Near-expiry alerts
+
+    • Expired stock alerts
+
+    • Transfer pending alerts
+
+    • Dashboard + email/in-app notifications
+
+
+📊 9. Reports & Analytics (MVP-Level)
+Enough to run the business.
+    • Stock summary (by product & warehouse)
+
+    • Low stock report
+
+    • Expiry report
+
+    • Batch-wise stock report
+
+    • Serial number report
+
+    • Stock movement report
+
+    • Inventory valuation (FIFO / Avg)
+
+    • Purchase vs sales report
+
+
+👥 10. User, Role & Permissions (Basic)
+Security without complexity.
+    • Admin role
+
+    • Warehouse manager role
+
+    • Staff role
+
+    • Permission-based access
+
+    • Activity logs (who did what)
+
+
+🔍 11. Search, Filter & UX Essentials
+For daily operations.
+    • Global search (name, SKU, barcode)
+
+    • Filter by warehouse, category, batch
+
+    • Sort by stock, expiry, date
+
+    • Quick stock view
+
+    • Dashboard KPIs
+
+        ◦ Total products
+
+        ◦ Total stock value
+
+        ◦ Low stock items
+
+        ◦ Expiring soon
+
+
+🔐 12. System & Data Essentials
+MVP stability features.
+    • Data export (CSV / Excel)
+
+    • Pagination & performance optimization
+
+    • API-ready architecture
+
+    • Soft delete support
+
+    • Timezone & currency settings
+
+
